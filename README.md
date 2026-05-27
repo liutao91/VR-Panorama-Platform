@@ -1,4 +1,4 @@
-# VR 全景漫游管理与用户系统 (VR Test Platform)
+# VR 全景漫游管理与用户系统 (VR_Panorama_Platform)
 
 ## 📖 项目简介
 
